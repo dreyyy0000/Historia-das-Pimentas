@@ -1,161 +1,301 @@
-# História das Pimentas
+ <div align="center">
 
-### Pimentas e molhos tradicionais do Brasil — uma experiência editorial em 3D
+# HISTÓRIA DAS PIMENTAS
 
-**História das Pimentas** é um acervo editorial interativo que explora a trajetória histórica, botânica e gastronômica das pimentas do gênero *Capsicum* no Brasil, além de apresentar molhos e preparos tradicionais presentes em diferentes regiões do país.
+### A HERANÇA BOTÂNICA E GASTRONÔMICA DO BRASIL
 
-O projeto combina narrativa histórica, direção de arte inspirada na Mata Atlântica, modelos tridimensionais, fotografia gastronômica e recursos gráficos desenvolvidos com WebGL, Three.js e shaders GLSL.
+**Um arquivo digital interativo sobre biodiversidade, história e cultura alimentar brasileira.**
+
+<br />
+
+<img src="https://img.shields.io/badge/EXPERIENCE-INTERACTIVE_3D-183D2B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RENDERING-WEBGL-EE5B42?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ENGINE-THREE.JS-252525?style=for-the-badge&logo=threedotjs" />
+<img src="https://img.shields.io/badge/BUILT_WITH-JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" />
+
+<br />
+
+[PORTFÓLIO](https://dreyyy0000.github.io/drey-portfolio/) · [GITHUB](https://github.com/dreyyy0000)
+
+</div>
 
 ---
 
-## Sumário
+<div align="center">
 
-- [Sobre o projeto](#sobre-o-projeto)
-- [Experiência e conteúdo](#experiência-e-conteúdo)
-- [Recursos interativos](#recursos-interativos)
-- [Tecnologias utilizadas](#tecnologias-utilizadas)
-- [Estrutura do projeto](#estrutura-do-projeto)
-- [Executar localmente](#executar-localmente)
-- [Publicar no GitHub Pages](#publicar-no-github-pages)
-- [Fontes e referências](#fontes-e-referências)
-- [Autoria](#autoria)
+**01 / PROJECT OVERVIEW**
+
+*Uma experiência que conecta natureza, memória e tecnologia.*
+
+</div>
+
+## ◈ Sobre o projeto
+
+**História das Pimentas** é uma experiência digital imersiva que investiga a trajetória histórica, botânica e gastronômica das pimentas do gênero *Capsicum* no Brasil.
+
+Desenvolvido com tecnologias de renderização tridimensional e recursos visuais personalizados, o projeto transforma um conteúdo histórico e cultural em uma experiência navegável, interativa e visualmente envolvente.
+
+A proposta vai além de apresentar informações: busca construir uma narrativa que conecta as tradições dos povos originários, as influências culturais africanas e portuguesas e a presença das pimentas na gastronomia brasileira contemporânea.
+
+O resultado é um acervo digital que combina:
+
+- Modelagem e visualização tridimensional em tempo real.
+- Narrativa histórica organizada em capítulos.
+- Pesquisa botânica e gastronômica.
+- Fotografia e composição visual editorial.
+- Interações personalizadas e animações WebGL.
+- Experiência de navegação orientada pela rolagem.
 
 ---
 
-## Sobre o projeto
+## ◈ Identidade visual
 
-Mais do que um catálogo de ingredientes, **História das Pimentas** propõe uma jornada pela relação entre biodiversidade, cultura e alimentação no Brasil. A experiência acompanha a presença das pimentas nas tradições dos povos originários e suas transformações ao longo dos séculos, considerando também as influências africanas e portuguesas na formação da culinária brasileira.
+A direção de arte foi desenvolvida a partir de referências da biodiversidade brasileira, especialmente da Mata Atlântica e de elementos presentes na cultura gastronômica nacional.
 
-A identidade visual combina referências naturais e editoriais. A paleta utiliza tons profundos de verde — inspirados na Mata Atlântica —, acentos em vermelho-malagueta e dourado-tucupi, além de superfícies claras que favorecem a leitura dos capítulos históricos.
+| Elemento | Cor | Código |
+|:--|:--|:--|
+| Forest Green | Verde-floresta | `#0B1410` |
+| Deep Botanical | Verde profundo | `#10251B` |
+| Malagueta | Vermelho intenso | `#EE5B42` |
+| Tucupi | Dourado açafrão | `#E6AF42` |
+| Alabaster | Papel claro | `#FAF7F0` |
+| Warm Limestone | Calcário quente | `#F1EAE0` |
 
-| Elemento | Direção visual |
-| --- | --- |
-| Verde-floresta | `#0B1410` e `#10251B` |
-| Vermelho-malagueta | `#EE5B42` |
-| Dourado-tucupi | `#E6AF42` |
-| Papel-alabastro | `#FAF7F0` |
-| Calcário quente | `#F1EAE0` |
+A tipografia também segue uma proposta editorial:
 
-## Experiência e conteúdo
+- **Anton:** títulos de impacto e chamadas principais.
+- **Newsreader:** textos narrativos e conteúdo histórico.
+- **Archivo Narrow:** metadados, índices e informações complementares.
 
-A navegação é organizada em nove momentos principais, conectados por uma narrativa contínua. A abertura utiliza uma cena 3D em tela cheia; os capítulos seguintes aprofundam os aspectos botânicos, históricos e gastronômicos do tema.
+---
 
-### 1. Abertura 3D — Malagueta & Tucupi
+<div align="center">
 
-A experiência começa com uma garrafa tridimensional criada proceduralmente com `LatheGeometry`, materiais físicos e ambiente de reflexão. O conteúdo apresenta duas identidades visuais:
+**02 / THE EXPERIENCE**
 
-- **Malagueta:** atmosfera botânica escura e líquido em tonalidade vermelho-brasa.
-- **Tucupi:** composição dourada, inspirada na cor do ingrediente.
+*Uma narrativa dividida em nove momentos.*
 
-Uma transição visual em GLSL (*Liquid Wipe*) alterna entre os dois estados. Partículas luminosas, iluminação orbital e elementos reativos à rolagem complementam a cena.
+</div>
 
-### 2. Raízes nativas — Nasce no Brasil e marca
+## ◈ Experiência e estrutura narrativa
 
-Capítulo dedicado às origens sul-americanas das pimentas e à relação histórica desses ingredientes com os povos originários. Ingredientes distribuídos em paralaxe 3D podem ser selecionados para revelar informações botânicas.
+### 01 — Abertura: Malagueta & Tucupi
 
-### 3. Da aldeia à cozinha do Brasil
+A experiência começa com uma cena tridimensional em tela cheia, protagonizada por uma garrafa de molho modelada proceduralmente.
 
-Uma narrativa visual conecta técnicas e tradições culinárias indígenas às cozinhas regionais da Bahia, de Minas Gerais e de outros cenários gastronômicos brasileiros. O capítulo também oferece acesso ao conteúdo sobre molhos tradicionais.
+A composição utiliza:
 
-### 4. Cultura do fogo — Não é só picância. É memória.
+- `LatheGeometry` para construção da garrafa.
+- `MeshPhysicalMaterial` para propriedades físicas do vidro.
+- `RoomEnvironment` para iluminação e reflexões.
+- Shader GLSL personalizado para a transição Liquid Wipe.
+- Partículas luminosas e iluminação orbital.
+- Rótulo cilíndrico dinâmico e tampa de cera esculpida.
 
-A seção sintetiza a abordagem cultural do projeto em três eixos: **Origem Indígena**, **Fusão Cultural** e **Nos Restaurantes**. A transição da cena principal prepara a entrada na galeria botânica tridimensional.
+A cena apresenta duas identidades:
 
-### 5. Capítulo 01 — Cinco pimentas brasileiras em 3D
+**MALAGUETA** — atmosfera botânica escura, com líquido vermelho-brasa.
 
-Um visualizador dedicado apresenta cinco modelos anatômicos em formato `.glb`, com iluminação de estúdio, partículas e sombra sincronizada.
+**TUCUPI** — composição dourada, inspirada nas características visuais do ingrediente amazônico.
 
-| Pimenta | Identificação botânica | Ardência apresentada no projeto |
-| --- | --- | ---: |
+A transição entre os dois estados acontece automaticamente após períodos de inatividade ou por interação do visitante.
+
+### 02 — Raízes nativas
+
+Uma exploração das origens sul-americanas das pimentas e de sua relação com os conhecimentos tradicionais dos povos originários.
+
+Ingredientes flutuantes são distribuídos em uma composição de paralaxe tridimensional. Ao selecionar cada elemento, o visitante encontra informações botânicas em cartões interativos.
+
+### 03 — Da aldeia à cozinha do Brasil
+
+Uma narrativa visual sobre a passagem das tradições culinárias indígenas para diferentes contextos gastronômicos brasileiros.
+
+O capítulo conecta referências do moquém amazônico às cozinhas da Bahia, de Minas Gerais e aos restaurantes contemporâneos.
+
+### 04 — Cultura do fogo
+
+**Não é só picância. É memória.**
+
+Uma síntese cultural organizada em três pilares:
+
+- Origem Indígena.
+- Fusão Cultural.
+- Nos Restaurantes.
+
+A garrafa principal realiza uma transição gradual, preparando o cenário para a experiência botânica.
+
+### 05 — Atlas das pimentas brasileiras
+
+Um estúdio tridimensional dedicado a cinco variedades de pimentas presentes no projeto.
+
+| Espécie apresentada | Identificação botânica | Ardência |
+|:--|:--|--:|
 | Malagueta | *Capsicum frutescens* | 60.000–100.000 SHU |
 | Dedo-de-Moça | *Capsicum baccatum* var. *pendulum* | 5.000–15.000 SHU |
-| Pimenta Biquinho | *Capsicum chinense* | 0–1.000 SHU |
+| Biquinho | *Capsicum chinense* | 0–1.000 SHU |
 | Cumari-do-Pará | *Capsicum chinense* | 30.000–50.000 SHU |
 | Pimenta-de-Cheiro | *Capsicum chinense* | 10.000–25.000 SHU |
 
-O visitante pode girar os modelos em 360°, aproximar ou afastar a visualização e consultar fichas com informações sobre espécie, origem, ardência e presença na gastronomia brasileira.
+Cada variedade possui um modelo tridimensional próprio em formato `.glb`.
 
-### 6. Capítulo 02 — Linha do tempo histórica
+O visitante pode:
 
-Quatro períodos organizam a narrativa histórica e suas referências documentais:
+- Rotacionar os modelos em 360°.
+- Aproximar e afastar a visualização.
+- Centralizar o ângulo de observação.
+- Consultar fichas botânicas.
+- Conhecer informações sobre origem, espécie e ardência.
 
-- **Antes de 1500 — Ky'ynha & sabedoria indígena:** cultivo pré-colombiano e referências à farinha *jiquitaia* do Alto Rio Negro.
-- **Século XVI — O mistério do nome “malagueta”:** crônicas de Gabriel Soares de Sousa e circulação de nomes nas rotas atlânticas.
-- **Séculos XVII a XIX — Dendê, cachaça & fogão a lenha:** encontros culturais e tradições de preparo e conservação.
-- **Restaurantes hoje — Biodiversidade na mesa brasileira:** diversidade de espécies e sua relação com ecossistemas como a Mata Atlântica e o Cerrado.
+A renderização utiliza `GLTFLoader`, iluminação de três pontos, reflexos especulares, partículas e sombras sincronizadas.
 
-### 7. Capítulo 03 — Curiosidades: botânica & cultura
+### 06 — Linha do tempo histórica
 
-Uma seção interativa em formato de acordeão reúne explicações sobre temas como:
+Uma jornada cronológica dividida em quatro períodos:
 
-- A ação da capsaicina e sua interação com o receptor `TRPV1`.
-- A presença da Dedo-de-Moça em preparos associados à pimenta calabresa.
-- O uso histórico da expressão “pimentas da terra” em registros coloniais.
-- A seleção da Pimenta Biquinho, conhecida por seu aroma e baixa ardência.
+| Período | Tema |
+|:--|:--|
+| Antes de 1500 | Ky'ynha e sabedoria indígena |
+| Século XVI | O mistério do nome Malagueta |
+| Séculos XVII–XIX | Dendê, cachaça e fogão a lenha |
+| Atualidade | Biodiversidade na gastronomia brasileira |
 
-### 8. Capítulo 04 — Molhos tradicionais nos restaurantes do Brasil
+O capítulo combina fotografia documental, registros históricos e notas de curiosidade.
 
-Um dossiê gastronômico apresenta cinco preparos associados a diferentes regiões e tradições culinárias:
+### 07 — Botânica & cultura
 
-1. **Tucupi com Murupi & Cumari** — Pará e Amazonas.
-2. **Molho Lambão & Azeite de Pimenta** — Bahia e Recôncavo.
-3. **Jiquitaia Ancestral** — Alto Rio Negro, com referências aos povos Baniwa e Tukano.
-4. **Conserva Mineira na Cachaça ou no Óleo** — Minas Gerais e interior.
-5. **Molho à Campanha com Dedo-de-Moça** — Rio de Janeiro, São Paulo e Sul.
+Um acervo de curiosidades apresentado em formato de acordeão interativo.
 
-Cada item apresenta contexto cultural, história do preparo, ingredientes tradicionais e exemplos de pratos com os quais costuma ser servido.
+Entre os temas explorados estão:
 
-### 9. Capítulo 05 — Encerramento e caderno botânico
+- A interação da capsaicina com o receptor `TRPV1`.
+- A relação entre a Dedo-de-Moça e a pimenta calabresa.
+- A expressão histórica “pimentas da terra”.
+- A seleção da Pimenta Biquinho e suas características.
 
-O encerramento reúne uma síntese do acervo e atalhos para retornar ao início ou explorar novamente o visualizador 3D.
+### 08 — Molhos tradicionais do Brasil
 
-O **Caderno Botânico**, acessível pelo botão `ACERVO` e pelos links do rodapé, funciona como uma gaveta lateral com três áreas de consulta:
+Um dossiê gastronômico que apresenta cinco preparos associados a diferentes tradições regionais:
 
-- **Glossário:** termos de origem indígena e técnicas culinárias, como *ky'ynha* e *moquém*.
-- **Fontes reais:** referências utilizadas na construção do conteúdo.
-- **Escala Scoville:** consulta à escala de ardência apresentada no projeto.
+1. Tucupi com Murupi & Cumari — Pará e Amazonas.
+2. Molho Lambão & Azeite de Pimenta — Bahia e Recôncavo.
+3. Jiquitaia Ancestral — Alto Rio Negro.
+4. Conserva Mineira na Cachaça ou no Óleo — Minas Gerais.
+5. Molho à Campanha com Dedo-de-Moça — Rio de Janeiro, São Paulo e Sul.
 
-Uma barra flutuante inferior oferece acesso rápido à alternância Malagueta/Tucupi, ao giro da garrafa e à navegação entre capítulos.
+Cada preparação apresenta seus ingredientes tradicionais, contexto cultural, história e presença na gastronomia.
 
-## Recursos interativos
+### 09 — Encerramento e Caderno Botânico
 
-- **Navegação guiada pela rolagem:** indicador de progresso fixo no topo e rolagem suave com Lenis.
-- **Animações de entrada:** revelação progressiva dos conteúdos com `IntersectionObserver`.
-- **Interações com o cursor:** efeitos de iluminação e realce em cartões interativos.
-- **Visualização 3D:** rotação dos modelos, controle de aproximação e centralização do ângulo.
-- **Transições em GLSL:** efeitos visuais personalizados para conectar as cenas.
-- **Acessibilidade:** suporte a `prefers-reduced-motion`, navegação por teclado, estados `focus-visible`, atributos ARIA e textos alternativos.
+O último momento reúne uma síntese da experiência e oferece acesso rápido aos principais conteúdos.
 
-## Tecnologias utilizadas
+O Caderno Botânico funciona como uma gaveta lateral de consulta, com três categorias:
 
-| Tecnologia | Aplicação |
-| --- | --- |
-| HTML5, CSS3 e JavaScript (ES Modules) | Estrutura, estilos e lógica da aplicação. |
-| [Three.js `v0.160.0`](https://threejs.org/) | Renderização 3D, materiais, ambiente e cenas. |
-| `GLTFLoader` | Carregamento dos modelos tridimensionais `.glb`. |
-| GLSL / `ShaderMaterial` | Shaders e transições visuais personalizadas. |
-| [Lenis `v1.1.13`](https://lenis.darkroom.engineering/) | Rolagem suave sincronizada com a animação. |
-| [Vite](https://vitejs.dev/) | Servidor de desenvolvimento e empacotamento. |
-| Google Fonts | Tipografia com Anton, Newsreader e Archivo Narrow. |
+- **Glossário:** termos de origem indígena e técnicas tradicionais.
+- **Fontes reais:** referências históricas e documentais.
+- **Escala Scoville:** consulta às faixas de ardência apresentadas.
 
-## Estrutura do projeto
+Uma barra flutuante inferior oferece navegação entre capítulos, alternância entre Malagueta e Tucupi e controle de rotação da garrafa.
 
-Estrutura do pacote preparado para publicação estática:
+---
+
+<div align="center">
+
+**03 / INTERACTION & ENGINEERING**
+
+*Tecnologia aplicada à experiência visual.*
+
+</div>
+
+## ◈ Engenharia e recursos interativos
+
+### Renderização tridimensional
+
+A experiência utiliza Three.js para construir e renderizar cenas 3D diretamente no navegador.
+
+Os principais recursos incluem:
+
+- Modelagem procedural.
+- Carregamento de modelos GLB.
+- Materiais físicos e reflexões.
+- Iluminação dinâmica.
+- Partículas com shaders.
+- Composições tridimensionais integradas à narrativa.
+
+### Shaders personalizados
+
+Os efeitos desenvolvidos com GLSL permitem criar transições visuais próprias, especialmente a transição Liquid Wipe utilizada na alternância entre Malagueta e Tucupi.
+
+### Navegação e animações
+
+- Lenis para rolagem suave.
+- `requestAnimationFrame` para sincronização das animações.
+- `IntersectionObserver` para revelação progressiva de conteúdos.
+- Efeitos de iluminação controlados pelo cursor.
+- Barra de progresso sincronizada com a rolagem.
+- Transições entre os capítulos.
+
+### Acessibilidade
+
+A experiência também contempla:
+
+- Navegação por teclado.
+- Estados visuais `focus-visible`.
+- Atributos ARIA.
+- Textos alternativos descritivos.
+- Suporte a `prefers-reduced-motion`.
+
+---
+
+## ◈ Stack tecnológica
+
+| Tecnologia | Responsabilidade |
+|:--|:--|
+| HTML5 | Estrutura da aplicação |
+| CSS3 | Identidade visual e composição |
+| JavaScript ES Modules | Lógica e interatividade |
+| Three.js 0.160.0 | Renderização tridimensional |
+| GLSL | Shaders personalizados |
+| GLTFLoader | Carregamento de modelos 3D |
+| MeshPhysicalMaterial | Materiais físicos |
+| Lenis 1.1.13 | Rolagem suave |
+| Vite | Desenvolvimento e build |
+| Google Fonts | Sistema tipográfico |
+
+**Principais bibliotecas e documentação:**
+
+- [Three.js](https://threejs.org/)
+- [Lenis](https://lenis.darkroom.engineering/)
+- [Vite](https://vitejs.dev/)
+
+---
+
+<div align="center">
+
+**04 / PROJECT STRUCTURE**
+
+*Organização dos arquivos e recursos.*
+
+</div>
+
+## ◈ Arquitetura de arquivos
 
 ```text
-.
-├── index.html                  # Aplicação, estilos, shaders e cenas 3D
-├── README.md                   # Documentação do projeto
-├── .nojekyll                   # Desativa o processamento Jekyll no Pages
-├── models/                     # Modelos 3D das cinco pimentas
+historia-das-pimentas/
+│
+├── index.html
+├── README.md
+├── .nojekyll
+│
+├── models/
 │   ├── 01_malagueta.glb
 │   ├── 02_dedo_de_moca.glb
 │   ├── 03_pimenta_biquinho.glb
 │   ├── 04_cumari_do_para.glb
 │   └── 05_pimenta_de_cheiro.glb
+│
 └── src/
     └── assets/
-        └── images/             # Fotografias e imagens utilizadas no site
+        └── images/
             ├── brazilian_food_card_1796881378071.jpg
             ├── brazilian_ingredients_sheet_1796881379355.jpg
             ├── scenery_atlantic_coast_1796881378999.jpg
@@ -164,71 +304,119 @@ Estrutura do pacote preparado para publicação estática:
             └── scenery_pepper_farm_1796881379016.jpg
 ```
 
-## Executar localmente
+O pacote estático concentra a aplicação principal no `index.html`, enquanto os modelos tridimensionais e os recursos visuais ficam organizados em diretórios próprios.
 
-> **Importante:** como o projeto utiliza módulos JavaScript, shaders e carregamento assíncrono de arquivos `.glb`, não abra o `index.html` diretamente pelo protocolo `file://`. Inicie um servidor HTTP local.
+---
 
-### Opção 1 — Servidor estático
+<div align="center">
 
-Com Python 3:
+**05 / LOCAL DEVELOPMENT**
+
+*Como executar a experiência.*
+
+</div>
+
+## ◈ Executar localmente
+
+Como o projeto utiliza módulos ES, shaders e carregamento assíncrono de modelos `.glb`, é necessário executar a aplicação por meio de um servidor HTTP local.
+
+### Requisitos
+
+- Navegador moderno com suporte a WebGL.
+- Python 3 ou Node.js.
+- Arquivos e diretórios do projeto preservados.
+
+### Método 01 — Python
+
+Na raiz do projeto, execute:
 
 ```bash
 python -m http.server 3000
 ```
 
-Ou com Node.js:
+Acesse:
+
+```text
+http://localhost:3000
+```
+
+### Método 02 — Node.js
 
 ```bash
 npx serve . -l 3000
 ```
 
-Em seguida, acesse [http://localhost:3000](http://localhost:3000) no navegador.
+### Método 03 — Vite
 
-### Opção 2 — Ambiente de desenvolvimento com Vite
-
-No repositório de desenvolvimento, com Node.js instalado e os scripts do Vite configurados no `package.json`, execute:
+No ambiente de desenvolvimento que contém o `package.json` e os scripts correspondentes:
 
 ```bash
 npm install
 npm run dev
 ```
 
-O terminal informará o endereço local disponibilizado pelo Vite.
+O Vite informará o endereço local de acesso no terminal.
 
-## Publicar no GitHub Pages
+---
 
-Para publicar o pacote estático diretamente pelo GitHub Pages:
+## ◈ Publicação — GitHub Pages
 
-1. Crie um repositório no GitHub, por exemplo, `historia-das-pimentas`.
-2. Envie para a branch `main` os arquivos `index.html`, `models/`, `src/`, `.nojekyll` e `README.md`.
-3. No repositório, acesse **Settings → Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**.
-5. Escolha a branch `main` e a pasta **`/(root)`**.
-6. Clique em **Save**.
+Para disponibilizar a versão estática:
 
-Após a publicação, o GitHub Pages disponibilizará o site em um endereço no formato:
+1. Crie um repositório no GitHub.
+2. Envie os arquivos do projeto para a branch `main`.
+3. Acesse `Settings` → `Pages`.
+4. Em `Build and deployment`, selecione `Deploy from a branch`.
+5. Escolha `main` e a pasta `/(root)`.
+6. Salve as configurações.
+
+O endereço de publicação seguirá o formato:
 
 ```text
 https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
 ```
 
-**Atenção:** confira se os caminhos dos modelos e das imagens no código correspondem à estrutura enviada ao repositório. Em hospedagem, diferenças entre letras maiúsculas e minúsculas nos nomes dos arquivos podem impedir o carregamento dos recursos.
-
-## Fontes e referências
-
-As referências indicadas no projeto incluem:
-
-- **Gabriel Soares de Sousa (1587).** *Tratado Descritivo do Brasil* — registro colonial sobre as chamadas “pimentas da terra” e seu cultivo na Bahia.
-- **Luís da Câmara Cascudo (1967).** *História da Alimentação no Brasil* — estudo sobre a formação indígena, africana e portuguesa da culinária brasileira.
-- **Embrapa Hortaliças.** Pesquisas sobre diversidade genética, cultivo e domesticação de espécies do gênero *Capsicum* no Brasil.
-
-## Autoria
-
-Projeto idealizado e desenvolvido por **[Drey](https://dreyyy0000.github.io/drey-portfolio/)**.
+**Importante:** verifique os caminhos relativos de todos os modelos e arquivos de imagem. O GitHub Pages diferencia letras maiúsculas e minúsculas nos nomes dos arquivos.
 
 ---
 
-<p align="center">
-  <strong>História das Pimentas</strong><br />
-  <em>Uma experiência interativa sobre biodiversidade, memória e cultura gastronômica brasileira.</em>
-</p>
+<div align="center">
+
+**06 / HISTORICAL REFERENCES**
+
+*O conteúdo como patrimônio cultural.*
+
+</div>
+
+## ◈ Fontes e referências
+
+O conteúdo histórico e botânico tem como referências:
+
+- **Gabriel Soares de Sousa (1587)** — *Tratado Descritivo do Brasil*. Registros coloniais sobre as pimentas cultivadas no território brasileiro.
+- **Luís da Câmara Cascudo (1967)** — *História da Alimentação no Brasil*. Formação histórica e cultural da culinária brasileira.
+- **Embrapa Hortaliças** — Pesquisas sobre diversidade genética, cultivo e domesticação de espécies do gênero *Capsicum*.
+
+As referências servem como base para a organização do conteúdo histórico, cultural e botânico apresentado na experiência.
+
+---
+
+<div align="center">
+
+**07 / AUTHORSHIP**
+
+*Concepção, desenvolvimento e identidade digital.*
+
+# DREY
+
+**Desenvolvimento Full Stack · Experiências Web · Tecnologia 3D**
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISITAR-183D2B?style=for-the-badge)](https://dreyyy0000.github.io/drey-portfolio/)
+[![GitHub](https://img.shields.io/badge/GITHUB-VER_PROJETOS-24292F?style=for-the-badge&logo=github)](https://github.com/dreyyy0000)
+
+---
+
+*História das Pimentas*
+
+**A tecnologia como meio de preservar, explorar e compartilhar a cultura brasileira.**
+
+</div>
